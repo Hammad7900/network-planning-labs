@@ -17,3 +17,7 @@ Download the repository, extract it and open `index.html` in a modern browser. N
 This public portfolio edition demonstrates selected interactions with sample data. Some examples were rebuilt for offline use. External integrations, customer records and production settings are excluded.
 
 Muhammad Hammad Ali
+
+## More code
+
+[C++ subnet exercise](subnet.cpp) reconstructs the IPv4 exercise for the 192.0.2.0 documentation block. Compile with `g++ -std=c++17 subnet.cpp -o subnet` and enter a prefix from 24 through 30. For 26 the last usable address ends in 62.
